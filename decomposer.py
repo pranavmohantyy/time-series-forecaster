@@ -1,0 +1,1 @@
+import pandas as pd\nfrom statsmodels.tsa.seasonal import seasonal_decompose\n\ndef decompose_series(df):\n    result = seasonal_decompose(df['temperature'], model='additive')\n    return result\n
